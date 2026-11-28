@@ -1,0 +1,4 @@
+id,connector_type,rated_power_kw,state
+DC-001,CCS2,120.0,Charging
+DC-002,CCS2,120.0,Available
+AC-001,Type 2,7.0,Fault

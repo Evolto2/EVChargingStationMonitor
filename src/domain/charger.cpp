@@ -15,4 +15,18 @@ std::string to_string(const ChargerState state) {
     return "Unknown";
 }
 
+std::optional<ChargerState> charger_state_from_string(const std::string_view value) {
+    if (value == "Available") {
+        return ChargerState::Available;
+    }
+    if (value == "Charging") {
+        return ChargerState::Charging;
+    }
+    if (value == "Fault") {
+        return ChargerState::Fault;
+    }
+
+    return std::nullopt;
+}
+
 }  // namespace evcs::domain
