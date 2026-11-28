@@ -1,0 +1,17 @@
+# CMake build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Visual Studio / VS Code local state
+.vs/
+.vscode/
+
+# Compiled artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
